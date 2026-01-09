@@ -1,0 +1,20 @@
+{% extends 'posts/base.html' %}
+{% load static %}
+
+{% block content %}
+    <section>
+        <header>
+            <h2>Postagens Recentes</h2>
+            <p>Acompanhe meus estudos de Ciência da Computação.</p>
+        </header>
+
+        {% for post in posts %}
+        <article>
+            <h3>{{ post.titulo }}</h3>
+            <p>{{ post.data_postagem }}</p>
+            <p>{{ post.conteudo | truncatechars:200 }}</p>
+            <a href="{% url 'post' post.id %}">Ler mais →</a>
+        </article>
+        {% endfor %}
+    </section>
+{% endblock %}

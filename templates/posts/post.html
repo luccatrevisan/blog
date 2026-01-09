@@ -1,0 +1,20 @@
+{% extends 'posts/base.html' %}
+{% load static %}
+
+{% block content %}
+    <article>
+        <header>
+            <a href="{% url 'index' %}">← Voltar para a lista</a>
+            <h2>{{ post.titulo }}</h2>
+            <p><i>Publicado em: {{ post.data_postagem }}</i></p>
+
+            {% if post.midia %}
+                <img src="{{ post.midia.url }}" alt="foto" style="max-width: 100%; height: auto;">
+            {% endif %}
+        </header>
+
+        <div style="white-space: pre-wrap;">
+            {{ post.conteudo }}
+        </div>
+    </article>
+{% endblock %}

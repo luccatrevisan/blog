@@ -1,0 +1,24 @@
+# Ambientes Virtuais
+venv/
+env/
+ENV/
+
+# Banco de Dados
+*.sqlite3
+
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Django
+__pycache__/
+*.pyc
+media/
+staticfiles/
+
+# Segurança
+.env
