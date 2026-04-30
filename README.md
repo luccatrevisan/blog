@@ -1,31 +1,92 @@
-Blog do Estudante 📝
+# Django Blog (Admin-Based CMS)
 
-Este é um projeto de blog desenvolvido com Django como parte dos meus estudos de desenvolvimento Backend. O objetivo foi criar uma plataforma dinâmica para publicação de artigos com suporte a mídias e uma interface organizada.
-Tecnologias Utilizadas:
+A backend-focused blog application built with Django, designed to manage and publish content through the Django Admin interface.
 
-    Python: Linguagem principal.
-    Django: Framework web para o backend.
-    SQLite: Banco de dados padrão utilizado em desenvolvimento.
-    HTML5 / CSS3: Estrutura e estilização da interface.
+## Overview
 
-Estrutura do Projeto
+This project demonstrates how to build and structure a content management system (CMS) using Django.
 
-O projeto segue um padrão de organização centralizado para facilitar a manutenção:
+Instead of focusing on end-user features, the application is centered on backend development concepts such as data modeling, admin management, and template rendering.
 
-    /posts: Aplicativo principal responsável pela lógica do blog e modelos.
+All content is created and managed through the Django Admin panel.
 
-    /static: Arquivos estáticos globais (CSS, Imagens).
+## Features
 
-    /templates: Arquivos HTML organizados de forma centralizada.
+- Create, edit, and delete blog posts via Django Admin
+- Upload and manage images for each post
+- Render posts using Django templates
+- Structured project architecture following Django best practices
 
-    /media: Armazenamento de imagens enviadas através das postagens.
+## Tech Stack
 
-Funcionalidades
+- Python  
+- Django  
+- SQLite (development database)  
+- HTML5 / CSS3  
 
-    Listagem de postagens com resumo de texto.
 
-    Página individual para leitura completa do post.
+## ▶️ How to Run
 
-    Suporte a imagens em cada postagem.
+1. Clone the repository:
 
-    Painel administrativo do Django para gerenciamento de conteúdo.
+```bash
+git clone https://github.com/your-username/django-blog.git
+cd django-blog
+```
+
+2. Create and activate a virtual environment:
+```bash
+# Windows
+python -m venv venv
+.\venv\Scripts\activate
+
+# macOS / Linux
+source venv/bin/activate
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+4. Apply migrations:
+```bash
+python manage.py migrate
+```
+
+5. Create an admin user:
+```bash
+python manage.py createsuperuser
+```
+
+6. Run the development server:
+```bash
+python manage.py runserver
+```
+
+7. Access the application:
+- Main page: http://127.0.0.1:8000/
+- Admin panel: http://127.0.0.1:8000/admin
+
+## What I Learned
+- Structuring Django applications using best practices
+- Modeling data with Django ORM
+- Managing content through Django Admin
+- Handling file uploads and media storage
+- Organizing templates and static files
+
+## Possible Improvements
+- Add user authentication for public access
+- Implement pagination for posts
+- Add search and filtering functionality
+- Deploy the application to a production environment
+
+## Disclaimer
+This project was developed for educational purposes to practice backend development with Django.
+
+## ✉️ Contact
+
+Lucca - [LinkedIn](https://www.linkedin.com/in/lucca-trevisan-86a181378/) | luccatrevisandev@gmail.com
+
+---
+**MIT License • Built with focus on learning and real-world problem solving**
